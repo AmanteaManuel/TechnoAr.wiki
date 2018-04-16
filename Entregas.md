@@ -10,7 +10,7 @@ El otro es una minuta que dejamos de las entrevistas que hicimos cualquier cosa 
 [Reentrega  Entrevista 1](https://github.com/AmanteaManuel/TechnoAr/tree/1.0.1/Documentacion)<br>
 Entrevista 1.doc<br>
 Entrevista 2.doc<br>
-SRS.doc<br>
+SRS.doc (La contraseña del documento es 123)<br>
 
 
 
