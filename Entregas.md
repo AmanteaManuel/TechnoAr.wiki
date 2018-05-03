@@ -11,6 +11,14 @@ Entrevista 1.doc<br>
 Entrevista 2.doc<br>
 SRS.doc (_La contraseña del documento es "123"._)
 
+***
+
+# Entrega 2<br>
+DER.doc
+[Historias de usuario](https://www.pivotaltracker.com/n/projects/2160998)
+
+***
+
 # Entrega 3<br>
 PGP.doc
 Riesgos.doc
