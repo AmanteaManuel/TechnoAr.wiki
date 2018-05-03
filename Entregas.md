@@ -14,14 +14,14 @@ SRS.doc (_La contraseña del documento es "123"._)
 ***
 
 # Entrega 2<br>
-DER.doc
-[Historias de usuario](https://www.pivotaltracker.com/n/projects/2160998)
+DER.doc<br>
+[Historias de usuario](https://www.pivotaltracker.com/n/projects/2160998)<br>
 
 ***
 
 # Entrega 3<br>
-PGP.doc
-Riesgos.doc
+PGP.doc<br>
+Riesgos.doc<br>
 [Entrega 3](https://github.com/AmanteaManuel/TechnoAr/tree/1.1.0/Documentacion)
 
 
