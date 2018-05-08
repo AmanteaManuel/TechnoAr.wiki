@@ -22,7 +22,9 @@ DER.doc<br>
 # Entrega 3<br>
 PGP.doc<br>
 Riesgos.doc<br>
+Correcion del DER<br>
 [Entrega 3](https://github.com/AmanteaManuel/TechnoAr/tree/1.1.0/Documentacion)
+
 
 
 
