@@ -7,7 +7,11 @@ Diego: Alta vehiculo(3), baja vehiculo(2), Modificar Vehiculo(3), Listar Vehicul
 Evelyn= Iniciar sesión(2), Cerrar sesión(1), ver perfil(3),Listar viajes(3), Ver detalle Viaje(2). = 12
 <br>
 ***
-
-
+### 07/05
+Manuel: Creación del framework(todas las capas), repositorio de github y vinculacion de proyecto con GitHub.(también se comenzó la implementación del mismo), capacitación y creación de la base de datos(SQL).Capacitación de HTML. Historia de usuario Listado de vehículo.<br>
+Diego:Capacitación de HTML, CSS y Bootstrap, Creacion del HTML (Home).Historia de usuario Listado de viajes.<br>
+Evely: Corrección del DER, historia de usuario Ver detalle de viaje. Capacitación de HTML.
+<br>
+***
 
 
