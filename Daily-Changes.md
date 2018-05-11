@@ -14,7 +14,7 @@ Evely: Corrección del DER, historia de usuario Ver detalle de viaje. Capacitaci
 <br>
 <hr>
 ### 11/05<br>
-Manuel: Termino de Crear la base de datos, trabajo en las clases de soporte del framework e hizo capacitación de HTML. Seguirá capacitándose en html Comenzara el html alta de usuario. Tuvo problemas con la base de datos y las relaciones de las entidades.
-Diego: Finalizo el html de la Home y se comenzó el html de la MasterPage, también hizo capacitaciones de html y css, terminara el html de la masterPage y comenzara Listar Vehiculo, comenzara la capacitación de .net. tuvo problemas con los htmls por falta de capacitación.
-Evelyn: Comenzo el HTML de iniciar sesión y cerrar sesion, hizo capacitación de HTML, seguirá capacitación de html y comenzara la de .net. Falta de capacitacion con html.
+Manuel: Termino de Crear la base de datos, trabajo en las clases de soporte del framework e hizo capacitación de HTML. Seguirá capacitándose en html Comenzara el html alta de usuario. Tuvo problemas con la base de datos y las relaciones de las entidades.<br>
+Diego: Finalizo el html de la Home y se comenzó el html de la MasterPage, también hizo capacitaciones de html y css, terminara el html de la masterPage y comenzara Listar Vehiculo, comenzara la capacitación de .net. tuvo problemas con los htmls por falta de capacitación.<br>
+Evelyn: Comenzo el HTML de iniciar sesión y cerrar sesion, hizo capacitación de HTML, seguirá capacitación de html y comenzara la de .net. Falta de capacitacion con html.<br>
 
