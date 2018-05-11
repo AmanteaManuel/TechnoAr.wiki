@@ -8,10 +8,13 @@ Evelyn: Iniciar sesión(2), Cerrar sesión(1), ver perfil(3),Listar viajes(3), V
 <br>
 ***
 ### 07/05<br>
-Manuel: Creación del framework(todas las capas), repositorio de github y vinculacion de proyecto con GitHub.(también se comenzó la implementación del mismo), capacitación y creación de la base de datos(SQL).Capacitación de HTML. Historia de usuario Listado de vehículo.<br>
+Manuel: Creación del framework(todas las capas), repositorio de github y vinculación de proyecto con GitHub.(también se comenzó la implementación del mismo), capacitación y creación de la base de datos(SQL). Capacitación de HTML. Historia de usuario Listado de vehículo.<br>
 Diego:Capacitación de HTML, CSS y Bootstrap, Diseño de la pagina principal(Home).Historia de usuario Listado de viajes.<br>
 Evely: Corrección del DER, historia de usuario Ver detalle de viaje. Capacitación de HTML.
 <br>
-***
-
+<hr>
+### 11/05<br>
+Manuel: Termino de Crear la base de datos, trabajo en las clases de soporte del framework e hizo capacitación de HTML. Seguirá capacitándose en html Comenzara el html alta de usuario. Tuvo problemas con la base de datos y las relaciones de las entidades.
+Diego: Finalizo el html de la Home y se comenzó el html de la MasterPage, también hizo capacitaciones de html y css, terminara el html de la masterPage y comenzara Listar Vehiculo, comenzara la capacitación de .net. tuvo problemas con los htmls por falta de capacitación.
+Evelyn: Comenzo el HTML de iniciar sesión y cerrar sesion, hizo capacitación de HTML, seguirá capacitación de html y comenzara la de .net. Falta de capacitacion con html.
 
