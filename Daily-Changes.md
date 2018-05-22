@@ -13,8 +13,17 @@ Diego:Capacitación de HTML, CSS y Bootstrap, Diseño de la pagina principal(Hom
 Evely: Corrección del DER, historia de usuario Ver detalle de viaje. Capacitación de HTML.
 <br>
 <hr>
-### 11/05<br>
+11/05<br>
 Manuel: Termino de Crear la base de datos, trabajo en las clases de soporte del framework e hizo capacitación de HTML. Seguirá capacitándose en html Comenzara el html alta de usuario. Tuvo problemas con la base de datos y las relaciones de las entidades.<br>
 Diego: Finalizo el html de la Home y se comenzó el html de la MasterPage, también hizo capacitaciones de html y css, terminara el html de la masterPage y comenzara Listar Vehiculo, comenzara la capacitación de .net. tuvo problemas con los htmls por falta de capacitación.<br>
 Evelyn: Comenzo el HTML de iniciar sesión y cerrar sesion, hizo capacitación de HTML, seguirá capacitación de html y comenzara la de .net. Falta de capacitacion con html.<br>
+<hr>
+14/05<br>
+No se avanzo sobre el proyecto(estuvimos estudiando para el teorico entre el 11 y el 14)<br>
+<hr>
+21/05<br>
+<h4>Manuel:</h4> Trabajo y finalizo las historias de usuario: alta de usuario, modificar usuario, trabajo sobre el framework, termino curso de css. trabajo sobre cambios en la base de datos, trabajara sobre la publicacion del viaje y brindara soporte sobre .net.
+<h4>Diego:</h4>Trabajo sobre las historias alta del vehículo y baja (falta probarlos), escribió la historia de usuario listar vehículos , capacitación de .net. trabajara sobre la historia de usuario modificar vehículo.
+
+
 
