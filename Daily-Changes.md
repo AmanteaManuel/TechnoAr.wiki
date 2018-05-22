@@ -1,27 +1,32 @@
 # Sprint 1
 
-### 03/05
-#### Distribución de tareas:<br>
+<h3>03/05</h3>
+<h3>Distribución de tareas:</h3>
+<br>
 <h4>Manuel:</h4> publicar viaje(5),alta Usuario(3),Modificar Usuario(5). = 13<br>
 <h4>Diego:</h4> Alta vehiculo(3), baja vehiculo(2), Modificar Vehiculo(3), Listar Vehiculos(3). = 12<br>
 <h4>Evelyn:</h4> Iniciar sesión(2), Cerrar sesión(1), ver perfil(3),Listar viajes(3), Ver detalle Viaje(2). = 12
 <br>
-***
-### 07/05<br>
+<hr>
+<h3>07/05</h3>
+<br>
 <h4>Manuel:</h4> Creación del framework(todas las capas), repositorio de github y vinculación de proyecto con GitHub.(también se comenzó la implementación del mismo), capacitación y creación de la base de datos(SQL). Capacitación de HTML. Historia de usuario Listado de vehículo.<br>
 <h4>Diego:</h4>Capacitación de HTML, CSS y Bootstrap, Diseño de la pagina principal(Home).Historia de usuario Listado de viajes.<br>
 <h4>Evely:</h4> Corrección del DER, historia de usuario Ver detalle de viaje. Capacitación de HTML.
 <br>
 <hr>
-11/05<br>
+<h3>11/05</h3>
+<br>
 <h4>Manuel:</h4> Termino de Crear la base de datos, trabajo en las clases de soporte del framework e hizo capacitación de HTML. Seguirá capacitándose en html Comenzara el html alta de usuario. Tuvo problemas con la base de datos y las relaciones de las entidades.<br>
 <h4>Diego:</h4> Finalizo el html de la Home y se comenzó el html de la MasterPage, también hizo capacitaciones de html y css, terminara el html de la masterPage y comenzara Listar Vehiculo, comenzara la capacitación de .net. tuvo problemas con los htmls por falta de capacitación.<br>
 <h4>Evelyn:</h4> Comenzo el HTML de iniciar sesión y cerrar sesion, hizo capacitación de HTML, seguirá capacitación de html y comenzara la de .net. Falta de capacitacion con html.<br>
 <hr>
-14/05<br>
+<h3>14/05</h3>
+<br>
 No se avanzo sobre el proyecto(estuvimos estudiando para el teorico entre el 11 y el 14)<br>
 <hr>
-21/05<br>
+<h3>21/05</h3>
+<br>
 <h4>Manuel:</h4> Trabajo y finalizo las historias de usuario: alta de usuario, modificar usuario, trabajo sobre el framework, termino curso de css. trabajo sobre cambios en la base de datos, trabajara sobre la publicacion del viaje y brindara soporte sobre .net.
 <h4>Diego:</h4>Trabajo sobre las historias alta del vehículo y baja (falta probarlos), escribió la historia de usuario listar vehículos , capacitación de .net. trabajara sobre la historia de usuario modificar vehículo.
 
