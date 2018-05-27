@@ -33,14 +33,13 @@ No se avanzo sobre el proyecto(estuvimos estudiando para el teorico entre el 11 
 <hr>
 <h3>24/05</h3>
 <br>
-<h4>Manuel:</h4> Finalizo historias publicar viaje,Iniciar y cerrar Sesion y Listar Vehiculos. Ayudara a finalizar historias del ABM de los Vehiculos. Problemas -
-<h4>Diego:</h4>Siguio con la capacitacion de .net. Trabajo sobre las historias ABM del vehiculo. Fata conocimiento de asp.
-no desarrollara mas en asp, si no que ahora creara solo los html.
+<h4>Manuel:</h4> Finalizo historias publicar viaje,Iniciar sesión, cerrar Sesión y Listar Vehículos. Ayudara a finalizar historias del ABM de los Vehículos. Problemas -
+<h4>Diego:</h4>Siguió con la capacitación de .net. Trabajo sobre las historias ABM del vehículo. Falta conocimiento de asp. No desarrollara más en asp, si no que ahora creara solo los html.
 <h4>Evelyn:</h4> -.
 <hr>
 <h3>27/05</h3>
 <br>
-<h4>Manuel:</h4>Ayudo a Finalizar la implementación con Diego del ABM de Vehiculos, Creo una nueva Master, Implemetara HTMLS Listar Vehiculos, Ver Perfil y Ver viajes. Problemas -
-<h4>Diego:</h4> Trabajara sobre los htmls Listar Viaje, Ver viaje y Ver Perfil. Finalizo implementacion HTML ABM Vehiculos.
+<h4>Manuel:</h4>Ayudo a Finalizar la implementación con Diego del ABM de Vehiculos, Creo una nueva Master. Implemetara HTMLS Listar Vehiculos, Ver Perfil y Ver viajes. Problemas -
+<h4>Diego:</h4> Trabajara sobre los htmls Listar Viaje, Ver viaje y Ver Perfil. Finalizo implementación HTML ABM Vehículos.
 <h4>Evelyn:</h4> -.
 
