@@ -30,6 +30,14 @@ No se avanzo sobre el proyecto(estuvimos estudiando para el teorico entre el 11 
 <h4>Manuel:</h4> Trabajo y finalizo las historias de usuario: alta de usuario, modificar usuario, trabajo sobre el framework, termino curso de css. trabajo sobre cambios en la base de datos, trabajara sobre la publicacion del viaje y brindara soporte sobre .net.
 <h4>Diego:</h4>Trabajo sobre las historias alta del vehículo y baja (falta probarlos), escribió la historia de usuario listar vehículos , capacitación de .net. trabajara sobre la historia de usuario modificar vehículo.
 <h4>Evelyn:</h4> siguio con la capacitacion de .net. No puede avanzar con las hu por falta de conocimiento en asp.
-
-
+<h3>24/05</h3>
+<br>
+<h4>Manuel:</h4> Finalizo historias publicar viaje,Iniciar y cerrar Sesion y Listar Vehiculos. Ayudara a finalizar historias del ABM de los Vehiculos. Problemas -
+<h4>Diego:</h4>Siguio con la capacitacion de .net. Trabajo sobre las historias ABM del vehiculo. Fata conocimiento de asp.
+<h4>Evelyn:</h4> -.
+<h3>27/05</h3>
+<br>
+<h4>Manuel:</h4>
+<h4>Diego:</h4>
+<h4>Evelyn:</h4> -.
 
