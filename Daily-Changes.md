@@ -35,7 +35,7 @@ No se avanzo sobre el proyecto(estuvimos estudiando para el teorico entre el 11 
 <br>
 <h4>Manuel:</h4> Finalizo historias publicar viaje,Iniciar sesión, cerrar Sesión y Listar Vehículos. Ayudara a finalizar historias del ABM de los Vehículos. Problemas -
 <h4>Diego:</h4>Siguió con la capacitación de .net. Trabajo sobre las historias ABM del vehículo. Falta conocimiento de asp. No desarrollara más en asp, si no que ahora creara solo los html.
-<h4>Evelyn:</h4> -.
+<h4>Evelyn:</h4> Revisara Historias de usuario. probara que lo desarrollado cumpla con lo requerido por las historias-.
 <hr>
 <h3>27/05</h3>
 <br>
