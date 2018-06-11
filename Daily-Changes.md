@@ -43,3 +43,22 @@ No se avanzo sobre el proyecto(estuvimos estudiando para el teorico entre el 11 
 <h4>Diego:</h4> Trabajara sobre los htmls Listar Viaje, Ver viaje y Ver Perfil. Finalizo implementación HTML ABM Vehículos.
 <h4>Evelyn:</h4> -.
 
+# Sprint 2
+<h3>11/06</h3>
+<h3>Distribución de tareas:</h3>
+<br>
+<h4>Manuel:</h4>Modificar viaje(3), Baja viaje(2), Viajes semanales(5), rechazar pasajero(1)<br>
+<h4>Diego:</h4>Listar postulaciones(2) Ver datos del contacto(2) Anular postulacion al viaje(5), Listar postulantes(2)<br>
+<h4>Evelyn:</h4> Aceptar pasajero(3), Postularse a un viaje(3), dar de baja postulante(3)<br>
+<hr>
+<h4>Manuel:</h4> Corrección en la baja de los vehículos, realizo las correcciones del primer sprint, implemento la historia de viajes semanales.<br>
+Trabajara sobre el framework y las historias modificar y baja del viaje.<br>
+Problemas con la lógica de los viajes semanales<br>
+<h4>Diego:</h4>Agrego las nuevas historias de usuario<br>
+Trabajara sobre los html de los listados de postulaciones y postulantes<br>
+Problemas con asp.net <br>
+<h4>Evely:</h4>Revisión de los errores en los documentos<br>
+Realizara las correcciones de los documentos y las historias de usuario<br>
+Problemas con el lenguaje de programacion C# <br>
+
+<hr>
