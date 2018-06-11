@@ -52,7 +52,7 @@ Problemas con la lógica de los viajes semanales<br>
 <h4>Diego:</h4>Agrego las nuevas historias de usuario<br>
 Trabajara sobre los html de los listados de postulaciones y postulantes<br>
 Problemas con asp.net <br>
-<h4>Evely:</h4>Revisión de los errores en los documentos<br>
+<h4>Evelyn:</h4>Revisión de los errores en los documentos<br>
 Realizara las correcciones de los documentos y las historias de usuario<br>
 Problemas con el lenguaje de programacion C# <br>
 
