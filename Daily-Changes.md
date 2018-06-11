@@ -45,11 +45,6 @@ No se avanzo sobre el proyecto(estuvimos estudiando para el teorico entre el 11 
 
 # Sprint 2
 <h3>11/06</h3>
-<h3>Distribución de tareas:</h3>
-<br>
-<h4>Manuel:</h4>Modificar viaje(3), Baja viaje(2), Viajes semanales(5), rechazar pasajero(1)<br>
-<h4>Diego:</h4>Listar postulaciones(2) Ver datos del contacto(2) Anular postulacion al viaje(5), Listar postulantes(2)<br>
-<h4>Evelyn:</h4> Aceptar pasajero(3), Postularse a un viaje(3), dar de baja postulante(3)<br>
 <hr>
 <h4>Manuel:</h4> Corrección en la baja de los vehículos, realizo las correcciones del primer sprint, implemento la historia de viajes semanales.<br>
 Trabajara sobre el framework y las historias modificar y baja del viaje.<br>
