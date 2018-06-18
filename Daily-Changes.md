@@ -73,6 +73,8 @@ Problemas con otras materias<br>
 Tabajara sobre el listar postulados, postularse a un viaje y dar de baja pasajeros<br>
 <h4>Diego:</h4>Realizo las correcciones de las HU.<br>
 Trabajara sobre el Ver datos de contacto.<br>
-<h4>Evelyn:</h4>-.
+<h4>Evelyn:</h4>Trabajo sobre los documentos<br>
+Trabajara sobre las HU y las correcciones faltantes de la documentación<br>
+Problemas con la programación en C#<br>
 <hr>  
 
