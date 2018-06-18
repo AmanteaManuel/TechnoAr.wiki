@@ -54,6 +54,25 @@ Trabajara sobre los html de los listados de postulaciones y postulantes<br>
 Problemas con asp.net <br>
 <h4>Evelyn:</h4>Revisión de los errores en los documentos<br>
 Realizara las correcciones de los documentos y las historias de usuario<br>
-Problemas con el lenguaje de programacion C# <br>
-
+Problemas con el lenguaje de programación C# <br>
 <hr>
+<h3>14/06</h3>
+<hr>
+<h4>Manuel:</h4> Implemento el Framework de Dar de Baja Pasajero, Aceptar y Rechazar Postulantes, HTML mis viajes.<br>
+Trabajara sobre la funcionalidad de Aceptar y Rechazar postulantes.<br>
+<h4>Diego:</h4> Realizo los HTML listar postulantes y postulaciones, modifico las HU <br>
+realizara las correcciones de las HU y de los HTML<br>
+Problemas con las HU<br>
+<h4>Evelyn:</h4> Modificación de riesgos, PGP<br>
+Seguirá con la corrección de los documentos<br>
+Problemas con otras materias<br>
+<hr>
+<h3>17/06<h3>
+<hr>
+<h4>Manuel:</h4> Realizo la modificación de los viajes, listar postulantes, aceptar y rechazar pasajeros <br>
+Tabajara sobre el listar postulados, postularse a un viaje y dar de baja pasajeros<br>
+<h4>Diego:</h4>Realizo las correcciones de las HU.<br>
+Trabajara sobre el Ver datos de contacto.<br>
+<h4>Evelyn:</h4>-.
+<hr>  
+
