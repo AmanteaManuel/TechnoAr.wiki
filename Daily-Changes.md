@@ -77,4 +77,11 @@ Trabajara sobre el Ver datos de contacto.<br>
 Trabajara sobre las HU y las correcciones faltantes de la documentación<br>
 Problemas con la programación en C#<br>
 <hr>  
-
+<h3>21/06<h3>
+<hr>
+<h4>Manuel:</h4>Termino de implementar las HU<br>
+Trabajara sobre los errores de las HU<br>
+<h4>Diego:</h4>Corrigio las HU, ayudo a implementar los html faltantes<br> 
+Trabara en las correcciones de los html
+<h4>Evelyn:</h4>Trabajo en los documentos<br>
+Trabajara en las correcciones de las HU<br>
