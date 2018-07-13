@@ -80,8 +80,20 @@ Problemas con la programación en C#<br>
 <h3>21/06<h3>
 <hr>
 <h4>Manuel:</h4>Termino de implementar las HU<br>
-Trabajara sobre los errores de las HU<br>
+Trabajara sobre los  errores de las HU<br>
 <h4>Diego:</h4>Corrigio las HU, ayudo a implementar los html faltantes<br> 
 Trabara en las correcciones de los html
 <h4>Evelyn:</h4>Trabajo en los documentos<br>
 Trabajara en las correcciones de las HU<br>
+
+# Sprint 3
+<h3>13/07</h3>
+<hr>
+<h4>Manuel:</h4>Corrigió las historias del sprin  anterior (buscar viaje , viajes semanales , dar de baja postulante y aceptar pasajero)<br>
+Trabajara sobre el framework necesario para implementar las historias de preguntas , respiestas y calificaciones
+Problemas en falta de tiempo<br>
+<h4>Diego:</h4>Estuvo trabajando sobre la historia del pivotal ver los datos del chófer<br>
+Trabajara implementando los html faltantes<br>
+<h4>Evelyn:</h4> Trabajo en las modificaciones de los documentos<br>
+Ayudara en el testeo de la pagina<br>
+
