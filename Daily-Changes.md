@@ -90,7 +90,7 @@ Trabajara en las correcciones de las HU<br>
 <h3>13/07</h3>
 <hr>
 <h4>Manuel:</h4>Corrigió las historias del sprin  anterior (buscar viaje , viajes semanales , dar de baja postulante y aceptar pasajero)<br>
-Trabajara sobre el framework necesario para implementar las historias de preguntas , respiestas y calificaciones
+Trabajara sobre el framework necesario para implementar las historias de preguntas , respiestas y calificaciones<br>
 Problemas en falta de tiempo<br>
 <h4>Diego:</h4>Estuvo trabajando sobre la historia del pivotal ver los datos del chófer<br>
 Trabajara implementando los html faltantes<br>
