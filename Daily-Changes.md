@@ -97,3 +97,14 @@ Trabajara implementando los html faltantes<br>
 <h4>Evelyn:</h4> Trabajo en las modificaciones de los documentos<br>
 Ayudara en el testeo de la pagina<br>
 
+<h3>19/07</h3>
+<hr>
+<h4>Manuel:</h4>Termino de escribir framework de preguntas , repuestas y calificaciones , implemento las historias de usuario (buscar viaje ,ver registro de viajes, baja de usuario y deshabilitar vehículo)<br>
+Trabajara con la historia de usuario anular postulacion al viaje , calificar pasajero , calificar chófer y comentario de calificación<br>
+<h4>Diego:</h4>Trabajo sobre el html de los pagos , agrego el boton de eliminar perfil<br>
+Trabajara sobre los html de preguntas y respuestas<br>
+Problemas en la programación<br>
+<h4>Evelyn:</h4>Termino las correcciones de los documentos de pgp y riesgos<br>
+Trabajara en el testeo de la pagina<br>
+Problemas en la programación en c#<br>
+
