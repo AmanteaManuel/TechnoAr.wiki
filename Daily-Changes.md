@@ -114,5 +114,5 @@ Problemas en la programación en c#<br>
 Implementara las historias faltantes<br>
 <h4>Diego:</h4> Arreglo los errores de las historias viajes semanales , dar de baja postulante , aceptar pasajero , ver datos de contacto chófer , buscar viaje y ver registro viajes<br>
 Trabajara en las pruebas de la pagina<br>
-<h4>Evelyn:</h4> Termino de arreglar unas dudas que tenia sobre el documento de pgp<br>
+<h4>Evelyn:</h4> Termino de arreglar una corrección que faltaba en el documento de pgp<br>
 Trabajara en el testeo de la pagina<br>
