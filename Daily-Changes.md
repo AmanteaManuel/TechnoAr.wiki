@@ -112,7 +112,7 @@ Problemas en la programación en c#<br>
 <hr>
 <h4>Manuel:</h4> Implemento las historias anular postulacion a viaje , ver contactos de chófer ,estuvo aprendiendo java scrip , hizo test de la pagina y corrección de bug<br>
 Implementara las historias faltantes<br>
-<h4>Diego:</h4> Arreglo los errores de las historias viajes semanales , dar de baja postulante , aceptar pasajero , ver datos de contacto chófer , buscar viaje y ver registro viajes<br>
+<h4>Diego:</h4> Arreglo detalles de las historias viajes semanales , dar de baja postulante , aceptar pasajero , ver datos de contacto chófer , buscar viaje y ver registro viajes<br>
 Trabajara en las pruebas de la pagina<br>
 <h4>Evelyn:</h4> Termino de arreglar una corrección que faltaba en el documento de pgp<br>
 Trabajara en el testeo de la pagina<br>
