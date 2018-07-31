@@ -116,3 +116,10 @@ Implementara las historias faltantes<br>
 Trabajara en las pruebas de la pagina<br>
 <h4>Evelyn:</h4> Termino de arreglar una corrección que faltaba en el documento de pgp<br>
 Trabajara en el testeo de la pagina<br>
+
+<h3>31/07</h3>
+<hr>
+<h4>Manuel:</h4 Termino de implementar las historias de usuario, hizo pruebas y corrigió los bugs<br>
+<h4>Diego:</h4> Hizo las pruebas en la pagina y corrigió los últimos detalles en el pivotal<br>
+<h4>Evelyn:</h4> Pruebas en la pagina<br>
+Seguirá haciendo pruebas en la pagina<br>
